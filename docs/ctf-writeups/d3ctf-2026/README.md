@@ -4,8 +4,8 @@ All challenge writeups from **D3CTF 2026**.
 
 ### Total Challenges Solved: `9`
 
-#### 🔐 Crypto
-- [D3HFERP](crypto/d3hferp.md)
+#### 🎲 Misc
+- [proxyport](misc/proxyport.md)
 
 #### 🔍 Reverse
 - [PacMan](reverse/pacman.md)
@@ -20,6 +20,6 @@ All challenge writeups from **D3CTF 2026**.
 - [d3kbus](pwn/d3kbus.md)
 - [d3kheap2pro](pwn/d3kheap2pro.md)
 
-#### 🎲 Misc
-- [proxyport](misc/proxyport.md)
+#### 🔐 Crypto
+- [D3HFERP](crypto/d3hferp.md)
 
